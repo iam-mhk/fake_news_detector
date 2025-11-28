@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake News Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+  <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+</head>
+<body>
+  <!-- Video Background -->
+  <video autoplay muted loop id="bgVideo">
+    <source src="{{ url_for('static', filename='Moving globe 5.mp4') }}" type="video/mp4">
+  </video>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h1>📰 Fake News Detection</h1>
+    <form method="POST">
+      <textarea name="news_text" rows="8" cols="60" placeholder="Paste your news article here..."></textarea><br>
+      <p id="charCount">Characters: 0</p>
+      <button type="submit">Check Authenticity</button>
+    </form>
+
+    <div id="spinner">🔄 Checking authenticity...</div>
+
+    {% if prediction %}
+      <h2 id="result">🧠 Result: {{ prediction }}</h2>
+    {% endif %}
+  </div>
+</body>
+</html>

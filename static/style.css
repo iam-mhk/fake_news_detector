@@ -1,0 +1,78 @@
+/* Video background */
+#bgVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+  object-fit: cover;
+}
+
+/* Main container */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  margin: 100px auto;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Form elements */
+textarea {
+  width: 90%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  resize: vertical;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #00b894;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #019875;
+}
+
+#charCount {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+#spinner {
+  display: none;
+  margin-top: 15px;
+  font-size: 16px;
+  color: #ffeb3b;
+}
+
+#result {
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+#result.show {
+  opacity: 1;
+}
